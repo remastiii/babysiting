@@ -8,6 +8,11 @@
 .voucher-header img { width: 208px; height: auto; }
 .voucher-header-phone { text-align: right; font-size: .875rem; color: var(--muted); }
 .voucher-header-phone span { display: block; color: var(--navy); font-weight: 600; font-size: 1rem; }
+.voucher-header-actions { display: flex; align-items: center; gap: 1.5rem; }
+.voucher-languages { display: flex; border: 1px solid var(--border); border-radius: 8px; padding: 3px; gap: 3px; }
+.voucher-languages a { display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: .35rem .6rem; font-size: .875rem; font-weight: 600; border-radius: 5px; color: var(--navy); }
+.voucher-languages a[aria-current="page"] { background: var(--navy); color: white; }
+.voucher-languages a:hover { background: #e6f1fc; color: var(--navy); }
 .voucher-hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 5rem; align-items: center; padding-block: 5rem; }
 .voucher-eyebrow { color: var(--navy); font-size: .875rem; letter-spacing: .12em; font-weight: 600; margin-bottom: 1rem; }
 .voucher-hero h1 { font-size: clamp(2.2rem, 4.2vw, 3.4rem); letter-spacing: -.045em; line-height: 1.15; }
@@ -50,6 +55,9 @@
 .voucher-email { display: inline-block; margin-top: 1.5rem; text-decoration: underline; text-underline-offset: 4px; }
 .voucher-footer { padding-block: 2rem; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; font-size: .875rem; color: var(--muted); }
 @media (max-width: 760px) {
+  .voucher-header-inner { flex-wrap: wrap; padding-block: .75rem; }
+  .voucher-header-actions { gap: .75rem; }
+  .voucher-header-phone { display: none; }
   .voucher-header-inner { min-height: 76px; }
   .voucher-header img { width: 160px; }
   .voucher-header-phone { font-size: .8rem; }
