@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#174573"/><stop offset="1" stop-color="#082a4e"/></linearGradient></defs>
+<rect width="800" height="500" rx="28" fill="url(#b)"/>
+<rect x="22" y="22" width="756" height="456" rx="18" fill="none" stroke="#e9c78e" stroke-width="2"/>
+<circle cx="750" cy="50" r="180" fill="#ffffff" opacity=".035"/>
+<circle cx="30" cy="500" r="200" fill="#ffffff" opacity=".035"/>
+<g font-family="Arial,sans-serif"><text x="60" y="85" fill="white" font-size="32" font-weight="700">BabyGuard</text>
+<text x="60" y="135" fill="#e9c78e" font-size="15" letter-spacing="4">POKLON VAUČER</text>
+<text x="60" y="215" fill="white" font-size="38" font-weight="700">Malo vremena za mamu.</text>
+<text x="60" y="265" fill="white" font-size="25">Puno pažnje za mališane.</text>
+<text x="60" y="370" fill="#e9c78e" font-size="74" font-weight="700">4 sata</text>
+<text x="60" y="410" fill="white" font-size="21">čuvanja dece</text>
+<text x="60" y="452" fill="#c7d7e8" font-size="13">PRIMER VAUČERA · Broj sati i uslovi po dogovoru</text></g>
+<g stroke="#e9c78e" stroke-width="5" fill="none" stroke-linejoin="round"><path d="M622 333h95v24h-95zM632 357v66h75v-66M670 333v90M670 333c-60-8-44-57-18-32 10 10 18 32 18 32Zm0 0c60-8 44-57 18-32-10 10-18 32-18 32Z"/></g></svg>
