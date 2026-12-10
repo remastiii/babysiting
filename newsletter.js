@@ -50,10 +50,9 @@
     // Loading only on open avoids contacting Brevo before a visitor sees the form.
     var frame = document.createElement('iframe');
     frame.title = 'Zatražite vodič i izaberite prijavu na BabyGuard newsletter';
-    // Use Brevo's iframe URL; /serve/ is the full-page sharing link.
-    var embedUrl = new URL(formUrl);
-    embedUrl.pathname = embedUrl.pathname.replace(/^\/serve\//, '/v2/serve/');
-    frame.dataset.src = embedUrl.href;
+    // Same-origin copy of Brevo's HTML embed retains their validation/CAPTCHA
+    // and reports the provider's actual success state without a dashboard redirect.
+    frame.dataset.src = '/newsletter-form.html?v=20261210';
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
     content.appendChild(frame);
     var fallback = document.createElement('a');
@@ -88,8 +87,7 @@
   document.body.appendChild(feedback);
   window.addEventListener('message', function (event) {
     var frame = content.querySelector('iframe');
-    // Only our confirmation page, loaded inside this exact signup iframe,
-    // may report success. Brevo redirects there only after accepting the form.
+    // Only our form/confirmation page inside this exact iframe may report success.
     if (!frame || event.source !== frame.contentWindow ||
         (event.origin !== location.origin && event.origin !== 'https://babyguard.rs') ||
         !event.data || event.data.type !== 'babyguard:newsletter-submitted' || submitted) return;
