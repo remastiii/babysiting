@@ -75,34 +75,22 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ChildCare",
-    "logo": "https://babyguard.rs/brand/babyguard-logo.png",
+    "@type": "Organization",
+    "@id": "https://babyguard.rs/#babyguard",
     "name": "BabyGuard",
+    "url": "https://babyguard.rs/",
+    "logo": "https://babyguard.rs/brand/babyguard-logo.png",
     "image": "https://babyguard.rs/brand/babyguard-social.png",
-    "@id": "https://babyguard.rs",
-    "url": "https://babyguard.rs/ru.html",
+    "description": "Услуги няни в Белграде на несколько часов, на выходные, ночью и на регулярной основе.",
     "telephone": "+381613166770",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Звездара",
-      "addressLocality": "Белград",
-      "postalCode": "11000",
-      "addressCountry": "RS"
+    "email": "info@babyguard.rs",
+    "areaServed": {
+      "@type": "City",
+      "name": "Белград"
     },
-    "geo": {"@type": "GeoCoordinates", "latitude": 44.8172, "longitude": 20.4639},
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "00:00", "closes": "23:59"
-    },
-    "priceRange": "€20 - €30",
-    "description": "Профессиональный и срочный бэбиситтинг в Белграде – 24 часа в сутки, по вызову, в течение 1 часа.",
-    "availableLanguage": ["sr", "en", "ru"],
-    "aggregateRating": {"@type": "AggregateRating","ratingValue": "5","bestRating": "5","worstRating": "1","ratingCount": "47"},
-    "review": [
-      {"@type":"Review","author":{"@type":"Person","name":"Наталья К."},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Замечательный сервис! Няня приехала меньше чем через час, дети сразу с ней подружились. Очень рекомендую BabyGuard всем родителям.","datePublished":"2025-04-10"},
-      {"@type":"Review","author":{"@type":"Person","name":"Алексей П."},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Пользуемся BabyGuard каждые выходные. Высокий профессионализм, всегда вовремя и ответственно. Наши дети их обожают.","datePublished":"2025-05-02"},
-      {"@type":"Review","author":{"@type":"Person","name":"Ольга М."},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Срочно понадобилась помощь поздно ночью – BabyGuard ответили сразу. Настоящие спасители! Надёжный сервис.","datePublished":"2025-05-20"}
+    "sameAs": [
+      "https://www.instagram.com/babyguard.rs",
+      "https://share.google/JauFzBn7xJ3QZpIws"
     ]
   }
   </script>
@@ -387,27 +375,26 @@
     <section class="pricing-section scroll-sekcija" id="cenovnik">
       <div class="container">
         <div class="section-header reveal">
-          <h2>Цены</h2>
-          <p class="section-sub">Прозрачные цены без скрытых расходов. Окончательная цена согласовывается до начала услуги.</p>
+          <h2>Стоимость услуг няни в Белграде</h2>
+          <p class="section-sub">Укажите желаемое время, длительность и возраст детей. Мы согласуем стоимость до бронирования.</p>
         </div>
         <div class="pricing-grid">
           <div class="pricing-card reveal">
-            <h3>Дети до 3 лет</h3>
-            <p class="pricing-note">Новорождённые и малыши — требует специального опыта и внимания.</p>
-            <a href="#kontakt" class="btn-ghost">Отправить запрос</a>
+            <h3>Няня на несколько часов</h3>
+            <p class="pricing-note">Стоимость разового визита зависит от времени, длительности и потребностей семьи.</p>
+            <a href="#kontakt" class="btn-ghost">Узнать стоимость</a>
           </div>
           <div class="pricing-card pricing-card--featured reveal">
-            <h3>Дети 3–6 лет</h3>
-            <p class="pricing-note">Дошкольный возраст — игры, занятия, распорядок дня.</p>
-            <a href="#kontakt" class="btn-ghost">Отправить запрос</a>
+            <h3>Няня на выходные или на ночь</h3>
+            <p class="pricing-note">Укажите начало и конец смены, чтобы мы проверили доступность и уточнили стоимость.</p>
+            <a href="#kontakt" class="btn-ghost">Узнать стоимость</a>
           </div>
           <div class="pricing-card reveal">
-            <h3>Долгосрочный уход</h3>
-            <p class="pricing-note">Семейная скидка 10% для постоянных клиентов.</p>
-            <a href="#kontakt" class="btn-ghost">Отправить запрос</a>
+            <h3>Регулярный присмотр</h3>
+            <p class="pricing-note">Для регулярных смен или сотрудничества на несколько недель можно согласовать индивидуальные условия.</p>
+            <a href="#kontakt" class="btn-ghost">Узнать стоимость</a>
           </div>
         </div>
-        <p class="pricing-footer-note">Цены включают всё — без сюрпризов.</p>
       </div>
     </section>
 
@@ -417,6 +404,10 @@
         <div class="section-header reveal">
           <h2>Отзывы родителей</h2>
           <p class="section-sub">Что говорят семьи, пользующиеся нашими услугами</p>
+          <div class="review-links">
+            <a class="content-link" href="https://share.google/JauFzBn7xJ3QZpIws">Читать отзывы в Google</a>
+            <a class="content-link" href="https://g.page/r/CcJmFS3mh6sgEBM/review">Оставить отзыв</a>
+          </div>
         </div>
         <div class="reviews-grid">
           <blockquote class="review-card reveal">
@@ -448,7 +439,7 @@
           <div class="faq-item reveal">
             <details>
               <summary>Сколько стоит няня в Белграде за час?</summary>
-              <p>Стоимость услуг начинается <strong>от 890 дин/ч</strong> и зависит от вида услуги, срочности и продолжительности. Долгосрочное и регулярное сотрудничество обходится выгоднее, чем разовый или срочный вызов. Все цены согласовываются прозрачно до начала работы.</p>
+              <p>Стоимость зависит от времени, длительности и потребностей семьи. Если вам нужна няня несколько раз в неделю, уточните условия регулярных смен.</p>
             </details>
           </div>
           <div class="faq-item reveal">
@@ -466,7 +457,7 @@
           <div class="faq-item reveal">
             <details>
               <summary>Какие цены на ночной присмотр за детьми в Белграде?</summary>
-              <p>Ночной присмотр (20:00–07:00) стоит от <strong>8 000 до 12 000 RSD за ночь</strong>, в зависимости от длительности и местоположения. Цена всегда согласовывается заранее — без скрытых расходов.</p>
+              <p>Напишите, на какое время вам нужна няня, сколько месяцев ребёнку и в каком районе Белграда вы находитесь. Мы проверим доступность и согласуем цену до бронирования.</p>
             </details>
           </div>
           <div class="faq-item reveal">

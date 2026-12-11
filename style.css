@@ -603,8 +603,21 @@ h3 { font-size: 1rem; font-weight: 600; }
 .service-card:nth-child(5) { background: #a9c6e3; border-color: #b4c9df; }
 .service-card:nth-child(6) { background: #315e88; border-color: #315e88; }
 .service-card:nth-child(7) { background: #174573; border-color: #174573; }
+.service-card:nth-child(8) { background: #d4e3f3; border-color: #b4c9df; }
 .service-card:nth-child(-n+5) p { color: #24384d; }
-.service-card:nth-child(n+6) h3, .service-card:nth-child(n+6) p { color: #ffffff; }
+.service-card:nth-child(6) h3, .service-card:nth-child(6) p,
+.service-card:nth-child(7) h3, .service-card:nth-child(7) p,
+.service-card:nth-child(7) .service-card__link { color: #ffffff; }
+.service-card__link {
+  display: inline-block;
+  margin-top: .65rem;
+  color: var(--navy);
+  font-size: .85rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.content-link { color: var(--navy); text-decoration: underline; text-underline-offset: .15em; }
 
 /* ================================================================
    PRICING SECTION  #cenovnik
@@ -632,6 +645,14 @@ h3 { font-size: 1rem; font-weight: 600; }
 .reviews-section { padding: 5rem 0; background: var(--cream-mid); }
 
 .reviews-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.35rem; }
+.review-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin-top: .75rem;
+  font-size: .9rem;
+}
 
 .review-card {
   background: var(--white);

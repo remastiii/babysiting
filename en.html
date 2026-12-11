@@ -74,33 +74,22 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ChildCare",
-    "logo": "https://babyguard.rs/brand/babyguard-logo.png",
+    "@type": "Organization",
+    "@id": "https://babyguard.rs/#babyguard",
     "name": "BabyGuard",
+    "url": "https://babyguard.rs/",
+    "logo": "https://babyguard.rs/brand/babyguard-logo.png",
     "image": "https://babyguard.rs/brand/babyguard-social.png",
-    "@id": "https://babyguard.rs",
-    "url": "https://babyguard.rs/en.html",
+    "description": "Babysitting in Belgrade for occasional, weekend, overnight and regular bookings.",
     "telephone": "+381613166770",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Zvezdara",
-      "addressLocality": "Belgrade",
-      "postalCode": "11000",
-      "addressCountry": "RS"
+    "email": "info@babyguard.rs",
+    "areaServed": {
+      "@type": "City",
+      "name": "Belgrade"
     },
-    "geo": {"@type": "GeoCoordinates", "latitude": 44.8172, "longitude": 20.4639},
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "00:00", "closes": "23:59"
-    },
-    "priceRange": "€20 - €30",
-    "description": "Professional and emergency babysitting in Belgrade – available 24/7, on call, within 1 hour.",
-    "aggregateRating": {"@type": "AggregateRating","ratingValue": "5","bestRating": "5","worstRating": "1","ratingCount": "47"},
-    "review": [
-      {"@type":"Review","author":{"@type":"Person","name":"Sarah T."},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Amazing service! The babysitter arrived in under an hour and my kids loved her immediately. I highly recommend BabyGuard to all parents.","datePublished":"2025-04-10"},
-      {"@type":"Review","author":{"@type":"Person","name":"Michael L."},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"We use BabyGuard every weekend. Highly professional, always on time and reliable. Our children absolutely adore them.","datePublished":"2025-05-02"},
-      {"@type":"Review","author":{"@type":"Person","name":"Elena V."},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Needed emergency help late at night and BabyGuard responded immediately. Total lifesavers! A truly reliable service.","datePublished":"2025-05-20"}
+    "sameAs": [
+      "https://www.instagram.com/babyguard.rs",
+      "https://share.google/JauFzBn7xJ3QZpIws"
     ]
   }
   </script>
@@ -385,27 +374,26 @@
     <section class="pricing-section scroll-sekcija" id="cenovnik">
       <div class="container">
         <div class="section-header reveal">
-          <h2>Pricing</h2>
-          <p class="section-sub">Transparent pricing with no hidden costs. The final price is agreed before the service begins.</p>
+          <h2>Babysitting rates in Belgrade</h2>
+          <p class="section-sub">Request a quote with your preferred time, number of hours and children’s ages. We confirm the price before you book.</p>
         </div>
         <div class="pricing-grid">
           <div class="pricing-card reveal">
-            <h3>Children under 3</h3>
-            <p class="pricing-note">Newborns and babies — requires specialist experience and attention.</p>
-            <a href="#kontakt" class="btn-ghost">Send enquiry</a>
+            <h3>Occasional babysitting</h3>
+            <p class="pricing-note">We quote each booking based on the time, number of hours and care your children need.</p>
+            <a href="#kontakt" class="btn-ghost">Request a quote</a>
           </div>
           <div class="pricing-card pricing-card--featured reveal">
-            <h3>Children 3–6 years</h3>
-            <p class="pricing-note">Pre-school age — play, activities, routines.</p>
-            <a href="#kontakt" class="btn-ghost">Send enquiry</a>
+            <h3>Weekend and overnight care</h3>
+            <p class="pricing-note">Tell us when the shift starts and ends so we can check availability and price.</p>
+            <a href="#kontakt" class="btn-ghost">Request a quote</a>
           </div>
           <div class="pricing-card reveal">
-            <h3>Long-term care</h3>
-            <p class="pricing-note">10% family discount for regular clients.</p>
-            <a href="#kontakt" class="btn-ghost">Send enquiry</a>
+            <h3>Regular childcare</h3>
+            <p class="pricing-note">Ask about a tailored quote for recurring shifts or a booking over several weeks.</p>
+            <a href="#kontakt" class="btn-ghost">Request a quote</a>
           </div>
         </div>
-        <p class="pricing-footer-note">Prices include everything — no surprises.</p>
       </div>
     </section>
 
@@ -415,6 +403,10 @@
         <div class="section-header reveal">
           <h2>Parent reviews</h2>
           <p class="section-sub">What families who use our services say</p>
+          <div class="review-links">
+            <a class="content-link" href="https://share.google/JauFzBn7xJ3QZpIws">Read our Google reviews</a>
+            <a class="content-link" href="https://g.page/r/CcJmFS3mh6sgEBM/review">Leave a review</a>
+          </div>
         </div>
         <div class="reviews-grid">
           <blockquote class="review-card reveal">
@@ -446,7 +438,7 @@
           <div class="faq-item reveal">
             <details>
               <summary>How much does a babysitter cost in Belgrade per hour?</summary>
-              <p>Our rates start <strong>from 890 RSD/h</strong>, depending on the type of service, urgency and duration. Long-term and regular bookings are priced more favourably than short-notice or emergency care. All prices are agreed transparently before the service begins.</p>
+              <p>We quote based on the time, duration and care your family needs. If you need several shifts a week, ask about rates for regular bookings.</p>
             </details>
           </div>
           <div class="faq-item reveal">
@@ -464,7 +456,7 @@
           <div class="faq-item reveal">
             <details>
               <summary>What are the rates for overnight childcare in Belgrade?</summary>
-              <p>Overnight care (8 PM–7 AM) costs between <strong>8,000 and 12,000 RSD per night</strong>, depending on duration and location. The price is always agreed in advance — no hidden fees.</p>
+              <p>Send us your preferred hours, your baby’s age and your area in Belgrade. We’ll check availability and confirm the price before you book.</p>
             </details>
           </div>
           <div class="faq-item reveal">
